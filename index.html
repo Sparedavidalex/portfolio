@@ -360,7 +360,7 @@
             <svg class="external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
           </h3>
           <p class="project-list-desc">
-            Sistema completo de controle de caixa e planejamento financeiro familiar. Possui arquitetura isolada por conta com suporte multi-provedor de IA (Groq, Google Gemini, OpenAI), leitor de planilhas matriciais, gráficos interativos de fluxo financeiro, otimização de ORM contra N+1 queries e deploy containerizado no Render.
+            Sistema completo de controle de caixa e planejamento financeiro familiar. Possui arquitetura isolada por conta com suporte multi-provedor de IA (Groq, Google Gemini, OpenAI), leitor de planilhas matriciais, gráficos interativos de fluxo financeiro, otimização de ORM contra N+1 queries e deploy containerizado no Render. Problema resolvido: famílias sem visão do fluxo financeiro e dependentes de planilhas manuais passam a ter controle isolado por conta, importação de planilhas e análise com IA.
           </p>
           <ul class="project-list-tags">
             <li>FastAPI</li>
@@ -372,6 +372,28 @@
         </div>
       </a>
       
+      <a href="https://github.com/Sparedavidalex/InfraWatch" target="_blank" rel="noopener noreferrer" class="project-list-card reveal">
+        <div class="project-list-image" role="img" aria-label="InfraWatch — Monitoramento para pequenas empresas">
+          <div style="aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 2rem; font-weight: 700; color: var(--accent);">IW</div>
+        </div>
+        <div class="project-list-content">
+          <h3 class="project-list-title">
+            InfraWatch — Monitoramento para Pequenas Empresas
+            <svg class="external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+          </h3>
+          <p class="project-list-desc">
+            Problema resolvido: pequenas empresas descobrem quedas tarde demais e não têm equipe de monitoramento. O InfraWatch monitora sites, APIs, servidores, links e serviços internos, identifica indisponibilidades, registra incidentes e envia alertas em tempo real via Telegram e e-mail, com dashboard de uptime/downtime, gráficos e incidentes.
+          </p>
+          <ul class="project-list-tags">
+            <li>Monitoramento</li>
+            <li>HTTP/Ping</li>
+            <li>Telegram</li>
+            <li>Email</li>
+            <li>Dashboard</li>
+          </ul>
+        </div>
+      </a>
+
       <a href="https://github.com/Sparedavidalex/GLPI-11" target="_blank" rel="noopener noreferrer" class="project-list-card reveal">
         <div class="project-list-image">
           <img src="https://glpi-plugins.readthedocs.io/pt/latest/_images/logo-GLPI-300-blue.png" alt="Deploy GLPI na AWS">
@@ -382,7 +404,7 @@
             <svg class="external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
           </h3>
           <p class="project-list-desc">
-            Instalação, configuração e deploy do sistema de gestão de ativos e chamados (GLPI) rodando em uma instância EC2 da AWS. Configuração de regras de segurança, banco de dados e acessos.
+            Instalação, configuração e deploy do sistema de gestão de ativos e chamados (GLPI) rodando em uma instância EC2 da AWS. Configuração de regras de segurança, banco de dados e acessos. Problema resolvido: chamados sem notificação automática atrasavam os SLAs — agora o GLPI 11.0.6 roda em EC2 t3.micro com relay SMTP e automações.
           </p>
           <ul class="project-list-tags">
             <li>AWS EC2</li>
@@ -394,8 +416,8 @@
       </a>
 
       <a href="https://github.com/Sparedavidalex/IAssistent" target="_blank" rel="noopener noreferrer" class="project-list-card reveal">
-        <div class="project-list-image">
-          <img src="https://glpi-plugins.readthedocs.io/pt/latest/_images/logo-GLPI-300-blue.png" alt="IAssistent GLPI AI">
+        <div class="project-list-image" role="img" aria-label="IAssistent — IA para GLPI">
+          <div style="aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 2rem; font-weight: 700; color: var(--accent);">IA</div>
         </div>
         <div class="project-list-content">
           <h3 class="project-list-title">
@@ -403,7 +425,7 @@
             <svg class="external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
           </h3>
           <p class="project-list-desc">
-            Integração de IA dentro do GLPI para auxiliar em alterações e criações, automações e sugestões contextuais dentro do sistema.
+            Integração de IA dentro do GLPI para auxiliar em alterações e criações, automações e sugestões contextuais dentro do sistema. Problema resolvido: operar o GLPI exigia navegar por telas e campos manualmente — o assistente integrado ao GLPI 11 lê, audita e escreve com controle, via API Groq gratuita e modelo Llama 3.3 70B, em um widget de chat flutuante com histórico local de 6 mensagens.
           </p>
           <ul class="project-list-tags">
             <li>GLPI</li>
@@ -415,8 +437,8 @@
       </a>
 
       <div class="project-list-card no-link reveal">
-        <div class="project-list-image">
-          <img src="https://i.ibb.co/tdPJghp/Chat-GPT-Image-7-de-out-de-2025-17-55-43-1-removebg-preview-1.png" alt="Gestão de TI Instituto">
+        <div class="project-list-image" role="img" aria-label="IT Managed Services para Terceiro Setor">
+          <div style="aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 2rem; font-weight: 700; color: var(--accent);">IT</div>
         </div>
         <div class="project-list-content">
           <h3 class="project-list-title">
@@ -483,7 +505,7 @@
   <section id="estudando">
   <div class="container">
     <div class="section-header reveal">
-      <span class="section-tag">04 — o que estou estudando</span>
+      <span class="section-tag">05 — o que estou estudando</span>
       <h2>Em andamento</h2>
     </div>
 
@@ -556,12 +578,8 @@
             Curso de redes e fundamentos de infraestrutura em uma nova instituição, com foco em base sólida para atuação prática e estudos continuados.
           </p>
 
-          <div class="progress-bar">
-            <div class="progress-fill" style="--w: 0%"></div>
-          </div>
-
           <span class="progress-label">
-            Início previsto
+            Em andamento
           </span>
         </div>
       </div>
@@ -573,7 +591,7 @@
   <section id="contato">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-tag">05 — contato</span>
+        <span class="section-tag">06 — contato</span>
         <h2>Vamos conversar</h2>
       </div>
       <div class="contact-grid">
